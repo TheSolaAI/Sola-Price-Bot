@@ -3,6 +3,9 @@ import Cron from "cron";
 import axios from "axios";
 import { config } from "../config";
 import { findHolders } from "./helius_gpa";
+
+//redeploy
+
 export const client = new DiscordJs.Client({
   intents: [],
 });
